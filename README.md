@@ -35,18 +35,23 @@ Iris Gallery is designed to be a private, responsive, and customizable local med
 > [!IMPORTANT]
 > ## Current differences to original Iris Gallery
 >
->- Corrected scrollbubble calculation, exact date flip and simplified date display detection
->- Sticky header during scrolling
->- Bigger video gesture area (50% instead of 16%) and video volume changes relative to the system volume instead of direct controlling the device volume. >(Following common built-in videoplayer standards)
->- Semi-transparent photo/video detail-sheet
->- Improved external editior functionality
->- XPTags and DocumentName parser
->- Photo/Album grid change is column exact instead over dp, for both potrait mode and landscape mode (Better consistency for screen rotations)
->- Photo Grid: 1 to 7 columns, Album Grid: 2 to 6 columns
->- More fluent pinch to zoom for grid column amount change
->- Dedicated icons for fast grid change icon and the fast grid change icon now toggles through all photo columns (1 - 7)
->- Enhanced thumbnail loading, which results in better thumbnail quality across all column settings
->- Replaced "Library > Videos" item and "Settings > Photos only" setting with a filter icon/function inside the media tab
+>- (16.10.2026) Corrected scrollbubble calculation, exact date flip and simplified date display detection
+>- (16.10.2026) Sticky header during scrolling
+>- (16.10.2026) Semi-transparent photo/video detail-sheet
+>- (16.10.2026) Improved external editior functionality
+>- (16.10.2026) XPTags and DocumentName parser
+>- (16.10.2026) Photo/Album grid change is column exact instead over dp, for both potrait mode and landscape mode (Better consistency for screen rotations)
+>- (16.10.2026) Photo Grid: 1 to 7 columns, Album Grid: 2 to 6 columns
+>- (16.10.2026) More fluent pinch to zoom for grid column amount change
+>- (16.10.2026) Dedicated icons for fast grid change icon and the fast grid change icon now toggles through all photo columns (1 - 7)
+>- (16.10.2026) Enhanced thumbnail loading, which results in better thumbnail quality across all column settings
+>- (23.11.2026) Scrollbar visibility fixes. Also fixes for the scrollbar in mosaic grid
+>- (23.11.2026) Different and more dynamic mosaic grid calculation that allows more different sizes
+>- (26.11.2026) Year markers next to the scrollbar
+
+> ## Past differences
+>- (16.10.2026 - 17.11.2026) Bigger video gesture area (50% instead of 16%) and video volume changes relative to the system volume instead of direct controlling the device volume. >(Following common built-in videoplayer standards)
+>- (25.10.2026 - 1.11.2026) Replaced "Library > Videos" item and "Settings > Photos only" setting with a filter icon/function inside the media tab
 
 ---
 
